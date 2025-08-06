@@ -1,0 +1,93 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  line-height: 1.6;
+  background: #fff5ff;
+  color: #333;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+header {
+  background: lab(29.08% 20.78 -21.52);
+  color: rgb(248, 232, 255);
+  padding: 20px 0;
+}
+
+header h1 {
+  text-align: center;
+}
+
+nav {
+  text-align: center;
+  margin-top: 10px;
+}
+
+nav a {
+  color: rgb(245, 233, 255);
+  margin: 0 15px;
+  text-decoration: none;
+}
+
+.hero {
+  background: url('https://via.placeholder.com/1100x400') center/cover no-repeat;
+  color: rgb(60, 0, 99);
+  padding: 80px 0;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 2.5em;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 25px;
+  background: #f5deff;
+  color: rgb(76, 9, 91);
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+section {
+  padding: 50px 0;
+}
+
+.services .cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: rgb(250, 225, 255);
+  padding: 20px;
+  flex: 1;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.testimonials blockquote {
+  font-style: italic;
+  background: #946797;
+  padding: 20px;
+  border-left: 5px solid #ad83bc;
+  margin-top: 20px;
+}
+
+footer {
+  background: #5c435f;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  padding: 15px 0;
+}
